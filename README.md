@@ -160,4 +160,5 @@ uv add <package-name>
 
 ## License
 
-Add your license here.
+The MIT license (MIT)
+Copyright © 2026 Arya Nicosa

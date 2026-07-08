@@ -5,7 +5,7 @@
 
 ## Rep validity (anti-cheat)
 [ ] detect foot contact with ground (heel/ankle height threshold) [P1]
-[ ] track both legs and require AND condition for valid rep [P1]
+[ ] track both legs and require AND condition for valid rep, also measure the legs angle delta for movement quality analysis [P1]
 [ ] add ASCEND state so only full down-up cycles count
 [ ] reject reps with large left/right knee angle asymmetry
 
