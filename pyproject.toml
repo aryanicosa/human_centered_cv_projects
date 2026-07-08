@@ -1,0 +1,9 @@
+[project]
+name = "human-centered-cv-projects"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mediapipe>=0.10.35",
+    "numpy>=2.4.6",
+    "opencv-python>=5.0.0.93",
+]
